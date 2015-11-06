@@ -1,0 +1,3 @@
+SBURB is a text-based game, and you interact with it mainly through word based commands and use of the arrow keys. Currently all plans for it only allow for it to be a single-player game, as I don't really have the capacity for more than that.
+
+More to come later...
